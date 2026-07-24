@@ -72,7 +72,7 @@ Supports 10 programming languages with real-time detection:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Modepalli-Ravindra/DeepCodeX.git
+git clone https://github.com/hemanthsai8104/DeepCodeX.git
 cd DeepCodeX
 ```
 
@@ -243,8 +243,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 
 
