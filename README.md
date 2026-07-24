@@ -246,13 +246,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👨‍💻 Author
 
-**Modepalli Ravindra**
-
-- GitHub: [@Modepalli-Ravindra](https://github.com/Modepalli-Ravindra)
-
----
 
 <div align="center">
 
